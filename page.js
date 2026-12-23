@@ -1,11 +1,11 @@
-// The seven artwork images form their own sequence, separate from the two illustrations.
+// Keep the introductory illustration separate from the artwork gallery.
 const viewer = document.querySelector('dialog');
 const photo = viewer.querySelector('img');
 const caption = viewer.querySelector('figcaption');
 const controls = viewer.querySelector('.controls');
 const counter = viewer.querySelector('output');
 const links = [...document.querySelectorAll('.enlarge')];
-const plates = links.filter(link => link.querySelector('img').src.endsWith('.jpg'));
+const plates = links.filter(link => link.closest('.gallery'));
 let current = 0;
 
 function show(link) {
