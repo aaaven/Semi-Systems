@@ -1,4 +1,4 @@
-// The submitted plates form their own sequence, separate from the two illustrations.
+// The seven artwork images form their own sequence, separate from the two illustrations.
 const viewer = document.querySelector('dialog');
 const photo = viewer.querySelector('img');
 const caption = viewer.querySelector('figcaption');
